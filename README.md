@@ -1,16 +1,21 @@
-## Hi there 👋
+# Yuri Machado Moraes
 
-<!--
-**TheYuri01/TheYuri01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Acadêmico de Engenharia de Software (**UNISATC** — 4º semestre) e estagiário de **Suporte Técnico & Migração de Dados** na **Miner Tecnologia**.
 
-Here are some ideas to get you started:
+Atuo com migração de dados e qualidade de software (QA), além de desenvolver aplicações web e APIs em projetos acadêmicos e pessoais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Criciúma, SC — Brasil
+
+---
+
+### Stack & Ferramentas
+
+* **Linguagens & Web:** TypeScript, JavaScript, Python, PHP, React, Node.js, HTML5, CSS3
+* **Bancos de Dados:** PostgreSQL, MySQL, Supabase
+* **QA, Dados & Agilidade:** Testes Funcionais/UI, Migração de Dados (ETL), Git, GitHub Projects, Jira, Vercel, Render
+
+---
+
+### Contato
+
+[LinkedIn](https://www.linkedin.com/in/yurimachadomoraes) · yurimoraes248@gmail.com
